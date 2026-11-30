@@ -18,6 +18,7 @@ CHIP DMux8Way {
     OUT a, b, c, d, e, f, g, h;
 
     PARTS:
+
     DMux(in=in, sel=sel[2], a=s1, b=s2);
 
     Not(in=sel[0], out=nsel);
@@ -36,5 +37,6 @@ CHIP DMux8Way {
     And(a=i2, b=nsel1,  out=e);
     And(a=j2, b=nsel1,  out=f);
     And(a=i2, b=sel[1], out=g);
-    And(a=j2, b=sel[1], out=h);    
+    And(a=j2, b=sel[1], out=h);
+    
     }
