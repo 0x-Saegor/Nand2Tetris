@@ -1,0 +1,20 @@
+// R2 is set to the max between R0 and R1, then return to 0
+@0
+D=M
+@1
+D=D-M
+@12
+D;JGT
+@1
+D=M
+@2
+M=D
+@0
+0;JEQ
+//IF
+@0
+D=M
+@2
+M=D
+@0
+0;JEQ
